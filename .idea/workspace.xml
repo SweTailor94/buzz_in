@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="CargoProjects">
+    <cargoProject FILE="$PROJECT_DIR$/button_controller/Cargo.toml">
+      <package file="$PROJECT_DIR$/button_controller">
+        <feature name="default" enabled="true" />
+      </package>
+    </cargoProject>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="310af599-1509-4175-8d26-bed3376647e3" name="Changes" comment="Fixed bug in read_message" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ChangesViewManager" show_ignored="true">
+    <option name="groupingKeys">
+      <option value="directory" />
+      <option value="repository" />
+    </option>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="5937" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Rust File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="two_screens" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "SweTailor94"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/SweTailor94/buzz_in.git",
+    "accountId": "2783b4f0-c4e3-4888-9bcc-23b016234a3c"
+  },
+  "recentNewPullRequestHead": {
+    "server": {
+      "useHttp": false,
+      "host": "github.com",
+      "port": null,
+      "suffix": null
+    },
+    "owner": "SweTailor94",
+    "repository": "buzz_in"
+  }
+}]]></component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="ZqfMYIWx" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2075575851853704" />
+      <entry key="MS500" value="3.125441523912171" />
+      <entry key="S2" value="7.102805061537622" />
+      <entry key="S5" value="10.313896150048167" />
+      <entry key="S10" value="12.238701760637486" />
+      <entry key="S30" value="13.961591223061646" />
+      <entry key="S60" value="14.464108520340627" />
+      <entry key="M2" value="14.729950613233543" />
+      <entry key="M5" value="15.495510337461054" />
+      <entry key="M10" value="18.95811079594971" />
+      <entry key="M15" value="22.526228485360914" />
+      <entry key="M30" value="29.25875516199903" />
+      <entry key="H1" value="34.62007122692103" />
+      <entry key="H2" value="38.01560264456852" />
+      <entry key="H4" value="39.92815634599345" />
+      <entry key="D1" value="48.300432837809296" />
+      <entry key="W1" value="347.31013602877397" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="3.496537518733838E-210" />
+      <entry key="M15" value="3.5291345231558567E-140" />
+      <entry key="M30" value="4.905482942336882E-70" />
+      <entry key="H1" value="6.471038778869954E-35" />
+      <entry key="H2" value="2.4001299490503876E-17" />
+      <entry key="H4" value="1.4679249442600277E-8" />
+      <entry key="D1" value="0.32829535906488355" />
+      <entry key="W1" value="25.444882226623484" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.1355901057991042" />
+      <entry key="MS500" value="3.0866167294108844" />
+      <entry key="S2" value="7.07933316726713" />
+      <entry key="S5" value="10.299400176392314" />
+      <entry key="S10" value="12.229805101070946" />
+      <entry key="S30" value="13.958115878727654" />
+      <entry key="S60" value="14.462295186889092" />
+      <entry key="M2" value="14.72902391118184" />
+      <entry key="M5" value="15.495124817362791" />
+      <entry key="M10" value="18.9578878399641" />
+      <entry key="M15" value="22.526058788189665" />
+      <entry key="M30" value="29.258650179854627" />
+      <entry key="H1" value="34.620010638087365" />
+      <entry key="H2" value="38.01556977209369" />
+      <entry key="H4" value="39.92813919637364" />
+      <entry key="D1" value="48.62866906900979" />
+      <entry key="W1" value="372.75461666979027" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3IbQYVl8w0uwRMrQXhG0nUZ7RdN" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.rust.reset.selective.auto.import": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Projects/buzz_in",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
+    "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
+    "org.rust.first.attach.projects": "true",
+    "settings.editor.selected.configurable": "ml.llm.AcpAgentsConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RustProjectSettings">
+    <option name="toolchainHomeDirectory" value="$USER_HOME$/.cargo/bin" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="310af599-1509-4175-8d26-bed3376647e3" name="Changes" comment="" />
+      <created>1788030835646</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1788030835646</updated>
+      <workItem from="1788030836671" duration="3395000" />
+      <workItem from="1788727986876" duration="23286000" />
+      <workItem from="1789361334067" duration="136000" />
+      <workItem from="1789368600961" duration="11583000" />
+      <workItem from="1790202463473" duration="2086000" />
+      <workItem from="1794176612111" duration="4377000" />
+    </task>
+    <task id="LOCAL-00001" summary="RGB works but in wrong order">
+      <option name="closed" value="true" />
+      <created>1788786378198</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1788786378198</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Fixed bug in read_message">
+      <option name="closed" value="true" />
+      <created>1790240573571</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1790240573571</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Fixed bug in read_message">
+      <option name="closed" value="true" />
+      <created>1794592007372</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1794592007372</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="RGB works but in wrong order" />
+    <MESSAGE value="Fixed bug in read_message" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed bug in read_message" />
+  </component>
+</project>
