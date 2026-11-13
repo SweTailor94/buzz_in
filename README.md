@@ -1,6 +1,20 @@
 # buzz_in
 A rust project for bauzzin buttons and quiz app
 
+## Rust workspace
+
+The root workspace contains `button_controller`, `game_show_pi`, `messages`, and
+`test-buzz-in-server`, with a shared `Cargo.lock` and `target` directory.
+Run `cargo check` or `cargo test` from this folder for the host crates.
+
+Build the RP2040 firmware from its directory so Cargo uses its embedded target
+configuration and nightly toolchain:
+
+```sh
+cd button_controller
+cargo build
+```
+
 ## Connections
 | Color|Funtion|GPIO|Type|Wire color|
 |---|---|---:|---|---|

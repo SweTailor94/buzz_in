@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = [
+    "button_controller",
+    "game_show_pi",
+    "messages",
+    "test-buzz-in-server",
+]
+default-members = [
+    "game_show_pi",
+    "messages",
+    "test-buzz-in-server",
+]
