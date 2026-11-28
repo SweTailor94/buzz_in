@@ -4,8 +4,14 @@
     <content url="file://$MODULE_DIR$">
       <sourceFolder url="file://$MODULE_DIR$/button_controller/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/game_show_pi/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/messages/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/test-buzz-in-server/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/quiz_author/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/quiz_format/src" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/button_controller/target" />
       <excludeFolder url="file://$MODULE_DIR$/game_show_pi/target" />
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+      <excludeFolder url="file://$MODULE_DIR$/test-buzz-in-server/target" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

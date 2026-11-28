@@ -4,6 +4,8 @@ members = [
     "button_controller",
     "game_show_pi",
     "messages",
+    "quiz_author",
+    "quiz_format",
     "test-buzz-in-server",
 ]
 default-members = [

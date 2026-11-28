@@ -4,23 +4,34 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="CargoProjects">
-    <cargoProject FILE="$PROJECT_DIR$/button_controller/Cargo.toml">
+    <cargoProject FILE="$PROJECT_DIR$/Cargo.toml">
       <package file="$PROJECT_DIR$/button_controller">
         <feature name="default" enabled="true" />
       </package>
-    </cargoProject>
-    <cargoProject FILE="$PROJECT_DIR$/game_show_pi/Cargo.toml">
       <package file="$PROJECT_DIR$/game_show_pi">
+        <feature name="default" enabled="true" />
+      </package>
+      <package file="$PROJECT_DIR$/messages">
+        <feature name="default" enabled="true" />
+      </package>
+      <package file="$PROJECT_DIR$/quiz_author">
+        <feature name="default" enabled="true" />
+      </package>
+      <package file="$PROJECT_DIR$/quiz_format">
+        <feature name="default" enabled="true" />
+      </package>
+      <package file="$PROJECT_DIR$/test-buzz-in-server">
         <feature name="default" enabled="true" />
       </package>
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="310af599-1509-4175-8d26-bed3376647e3" name="Changes" comment="Stuff">
+    <list default="true" id="310af599-1509-4175-8d26-bed3376647e3" name="Changes" comment="Created Workspace">
       <change beforePath="$PROJECT_DIR$/.idea/buzz_in.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/buzz_in.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.toml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/button_controller/Cargo.lock" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,7 +45,7 @@
     </option>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="1302" />
+    <option name="cachedIndexableFilesCount" value="66" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -47,33 +58,33 @@
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
       <map>
-        <entry key="$PROJECT_DIR$" value="two_screens" />
+        <entry key="$PROJECT_DIR$" value="main" />
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "SweTailor94"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SweTailor94&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/SweTailor94/buzz_in.git",
-    "accountId": "2783b4f0-c4e3-4888-9bcc-23b016234a3c"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SweTailor94/buzz_in.git&quot;,
+    &quot;accountId&quot;: &quot;2783b4f0-c4e3-4888-9bcc-23b016234a3c&quot;
   },
-  "recentNewPullRequestHead": {
-    "server": {
-      "useHttp": false,
-      "host": "github.com",
-      "port": null,
-      "suffix": null
+  &quot;recentNewPullRequestHead&quot;: {
+    &quot;server&quot;: {
+      &quot;useHttp&quot;: false,
+      &quot;host&quot;: &quot;github.com&quot;,
+      &quot;port&quot;: null,
+      &quot;suffix&quot;: null
     },
-    "owner": "SweTailor94",
-    "repository": "buzz_in"
+    &quot;owner&quot;: &quot;SweTailor94&quot;,
+    &quot;repository&quot;: &quot;buzz_in&quot;
   }
-}]]></component>
+}</component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="ZqfMYIWx" />
   </component>
@@ -83,61 +94,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3278153887811097" />
-      <entry key="MS500" value="2.265580488259606" />
-      <entry key="S2" value="6.618584248656857" />
-      <entry key="S5" value="13.595655398083737" />
-      <entry key="S10" value="20.04883757624945" />
-      <entry key="S30" value="27.99052051184409" />
-      <entry key="S60" value="31.661936614423166" />
-      <entry key="M2" value="39.80748387377952" />
-      <entry key="M5" value="64.31105626400662" />
-      <entry key="M10" value="88.03252996902536" />
-      <entry key="M15" value="101.69146587876067" />
-      <entry key="M30" value="122.46158907755706" />
-      <entry key="H1" value="137.82669465461257" />
-      <entry key="H2" value="147.51321820393596" />
-      <entry key="H4" value="153.00465778024963" />
-      <entry key="D1" value="164.5618971790176" />
-      <entry key="W1" value="463.82648631140927" />
+      <entry key="MS100" value="1.0010686463154084" />
+      <entry key="MS500" value="1.269246340146125" />
+      <entry key="S2" value="2.5366947221532286" />
+      <entry key="S5" value="3.958498123333972" />
+      <entry key="S10" value="4.812638544926726" />
+      <entry key="S30" value="5.559241606474431" />
+      <entry key="S60" value="5.773410686009076" />
+      <entry key="M2" value="5.887315706316327" />
+      <entry key="M5" value="6.429344194734006" />
+      <entry key="M10" value="9.823951814700969" />
+      <entry key="M15" value="16.470237594343814" />
+      <entry key="M30" value="48.689743511290004" />
+      <entry key="H1" value="109.4712832471451" />
+      <entry key="H2" value="174.38705456254473" />
+      <entry key="H4" value="224.7334723896644" />
+      <entry key="D1" value="638.0826666353595" />
+      <entry key="W1" value="1577.6396582970867" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="9.774943841689882E-211" />
-      <entry key="M15" value="1.5088715338120057E-140" />
-      <entry key="M30" value="3.207552666360455E-70" />
-      <entry key="H1" value="5.232629863460176E-35" />
-      <entry key="H2" value="2.1582798825449152E-17" />
-      <entry key="H4" value="1.3920035848295529E-8" />
-      <entry key="D1" value="0.325402456582902" />
-      <entry key="W1" value="25.412729525784044" />
+      <entry key="S5" value="1.5938974504185575E-295" />
+      <entry key="S10" value="4.2530908951576956E-148" />
+      <entry key="S30" value="1.07628960128185E-49" />
+      <entry key="S60" value="5.083998677411865E-25" />
+      <entry key="M2" value="1.2058130002299429E-12" />
+      <entry key="M5" value="3.710756912415625E-5" />
+      <entry key="M10" value="0.012888512444342923" />
+      <entry key="M15" value="0.09266237790157804" />
+      <entry key="M30" value="0.6755126858562156" />
+      <entry key="H1" value="1.8341935347916805" />
+      <entry key="H2" value="3.0268459086175534" />
+      <entry key="H4" value="3.8918838914959917" />
+      <entry key="D1" value="6.02233576427297" />
+      <entry key="W1" value="29.50256905272426" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2605202523638435" />
-      <entry key="MS500" value="2.2441130429983014" />
-      <entry key="S2" value="6.603407762785644" />
-      <entry key="S5" value="13.583035354585878" />
-      <entry key="S10" value="20.03946030374155" />
-      <entry key="S30" value="27.986135180680588" />
-      <entry key="S60" value="31.659449986215414" />
-      <entry key="M2" value="39.805818870432674" />
-      <entry key="M5" value="64.30962452268437" />
-      <entry key="M10" value="88.03137549221738" />
-      <entry key="M15" value="101.69053033063403" />
-      <entry key="M30" value="122.46100383795832" />
-      <entry key="H1" value="137.82636204319996" />
-      <entry key="H2" value="147.5130399226907" />
-      <entry key="H4" value="153.00456535084558" />
-      <entry key="D1" value="164.88722807655037" />
-      <entry key="W1" value="489.23881290231793" />
+      <entry key="MS100" value="0.9405129441338402" />
+      <entry key="MS500" value="1.252811566453002" />
+      <entry key="S2" value="2.528176830987415" />
+      <entry key="S5" value="3.9531421739668966" />
+      <entry key="S10" value="4.80937162660462" />
+      <entry key="S30" value="5.557980370522372" />
+      <entry key="S60" value="5.772755309175903" />
+      <entry key="M2" value="5.886981460970386" />
+      <entry key="M5" value="6.429237359030627" />
+      <entry key="M10" value="9.836641975327016" />
+      <entry key="M15" value="16.56230325564613" />
+      <entry key="M30" value="49.36323170167609" />
+      <entry key="H1" value="111.30270444016328" />
+      <entry key="H2" value="177.41159245591868" />
+      <entry key="H4" value="228.6238630742846" />
+      <entry key="D1" value="644.1045306636992" />
+      <entry key="W1" value="1607.1417853877397" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -161,7 +172,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "fix__buttons__and__state",
     "ignore.virus.scanning.warn.message": "true",
     "last_opened_file_path": "C:/Projects/buzz_in",
     "node.js.detected.package.eslint": "true",
@@ -172,7 +183,7 @@
     "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
     "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
     "org.rust.first.attach.projects": "true",
-    "settings.editor.selected.configurable": "ml.llm.AcpAgentsConfigurable",
+    "settings.editor.selected.configurable": "preferences.editor",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -191,7 +202,14 @@
       <workItem from="1789361334067" duration="136000" />
       <workItem from="1789368600961" duration="11583000" />
       <workItem from="1790202463473" duration="2086000" />
-      <workItem from="1794176612111" duration="5332000" />
+      <workItem from="1794176612111" duration="5396000" />
+      <workItem from="1794595537691" duration="387000" />
+      <workItem from="1794749963300" duration="3416000" />
+      <workItem from="1794859600009" duration="14736000" />
+      <workItem from="1795701171140" duration="94000" />
+      <workItem from="1795701302111" duration="167000" />
+      <workItem from="1795701694866" duration="217000" />
+      <workItem from="1795701926618" duration="11451000" />
     </task>
     <task id="LOCAL-00001" summary="RGB works but in wrong order">
       <option name="closed" value="true" />
@@ -225,7 +243,15 @@
       <option name="project" value="LOCAL" />
       <updated>1794594482787</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Created Workspace">
+      <option name="closed" value="true" />
+      <created>1794595467536</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794595467536</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -235,6 +261,7 @@
     <MESSAGE value="RGB works but in wrong order" />
     <MESSAGE value="Fixed bug in read_message" />
     <MESSAGE value="Stuff" />
-    <option name="LAST_COMMIT_MESSAGE" value="Stuff" />
+    <MESSAGE value="Created Workspace" />
+    <option name="LAST_COMMIT_MESSAGE" value="Created Workspace" />
   </component>
 </project>
