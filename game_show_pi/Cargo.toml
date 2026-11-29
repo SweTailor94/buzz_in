@@ -1,5 +1,5 @@
 [package]
-name = "game_show"
+name = "game-show"
 version = "0.1.0"
 edition = "2024"
 
@@ -16,4 +16,5 @@ image = "0.25.8"
 rfd = "0.14"
 anyhow = "1.0.100"
 messages = {path = "../messages"}
+quiz-format = { path = "../quiz_format" }
 winapi = { version = "0.3.9", features = ["winuser"] }

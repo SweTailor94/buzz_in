@@ -9,7 +9,9 @@ use std::sync::{Arc, Mutex};
 use std::thread::{sleep, spawn};
 use std::time::Duration;
 
-const BUZZ_IN_SERVER_ADDR: &str = "127.0.0.1:49591"; //"10.42.0.100:49591"; //
+
+const BUZZ_IN_SERVER_ADDR: &str = "10.42.0.100:49591"; // The physical buttons
+const BUZZ_SERVER_LOCAL: &str = "127.0.0.1:49591";
 const POLL_INTERVAL: Duration = Duration::from_millis(50);
 const RECONNECT_DELAY: Duration = Duration::from_secs(1);
 const SOCKET_TIMEOUT: Duration = Duration::from_secs(1);
@@ -20,13 +22,19 @@ pub fn start_buttons_task(
     app_state_for_thread: Arc<Mutex<AppState>>,
 ) {
     spawn(move || {
+        let mut address = BUZZ_IN_SERVER_ADDR;
         loop {
             // Connect to buzz in server TCP socket @ 10.42.0.100:49591
-            let mut stream = match TcpStream::connect(BUZZ_IN_SERVER_ADDR) {
+            let mut stream = match TcpStream::connect(address) {
                 Ok(stream) => stream,
                 Err(err) => {
-                    eprintln!("Failed to connect to buzz in server: {err}");
+                    eprintln!("Failed to connect to buzz in server ({address}): {err}");
                     sleep(RECONNECT_DELAY);
+                    if address == BUZZ_IN_SERVER_ADDR {
+                        address = BUZZ_SERVER_LOCAL;
+                    } else {
+                        address = BUZZ_IN_SERVER_ADDR;
+                    }
                     continue;
                 }
             };
@@ -54,7 +62,7 @@ pub fn start_buttons_task(
                         break;
                     }
                 };
-
+                eprintln!("Got response: {response:?}");
                 match response {
                     Command::Buttons(order) => {
                         update_button_state(&app_state_for_thread, &repaint_signal_clone, order);
@@ -154,6 +162,9 @@ fn update_button_state(
 
     let should_repaint = {
         let mut app_state = app_state_for_thread.lock().unwrap();
+        if !app_state.armed || app_state.do_reset {
+            return;
+        }
         if button_order.iter().all(|button| *button == Button::None) {
             app_state.answer_index = 0;
         }
@@ -173,7 +184,7 @@ fn update_button_state(
             app_state.button = button_pressed;
             true
         }
-    }; 
+    };
 
     if should_repaint {
         let repaint_signal = repaint_signal_clone.lock().unwrap();
@@ -191,5 +202,56 @@ fn button_from_state(button_state: ButtonState) -> Button {
         ButtonState::Yellow => Button::Yellow,
         ButtonState::White => Button::White,
         ButtonState::None => Button::None,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn buzz_before_opening_a_quiz_updates_gui_state_and_requests_sound() {
+        let state = Arc::new(Mutex::new(AppState::default()));
+        let repaint = Arc::new(Mutex::new(None));
+        let order = [
+            ButtonState::Blue,
+            ButtonState::None,
+            ButtonState::None,
+            ButtonState::None,
+            ButtonState::None,
+        ];
+
+        update_button_state(&state, &repaint, order);
+        let state = state.lock().unwrap();
+        assert_eq!(state.button, Button::Blue);
+        assert_eq!(state.button_order[0], Button::Blue);
+        assert!(state.play_button_sound);
+    }
+
+    #[test]
+    fn ignores_buzzes_between_questions_and_while_reset_is_pending() {
+        let state = Arc::new(Mutex::new(AppState {
+            armed: false,
+            ..AppState::default()
+        }));
+        let repaint = Arc::new(Mutex::new(None));
+        let order = [ButtonState::Red; 5];
+
+        update_button_state(&state, &repaint, order);
+        assert_eq!(state.lock().unwrap().button, Button::None);
+        assert!(!state.lock().unwrap().play_button_sound);
+
+        {
+            let mut state = state.lock().unwrap();
+            state.armed = true;
+            state.do_reset = true;
+        }
+        update_button_state(&state, &repaint, order);
+        assert_eq!(state.lock().unwrap().button, Button::None);
+
+        state.lock().unwrap().do_reset = false;
+        update_button_state(&state, &repaint, order);
+        assert_eq!(state.lock().unwrap().button, Button::Red);
+        assert!(state.lock().unwrap().play_button_sound);
     }
 }

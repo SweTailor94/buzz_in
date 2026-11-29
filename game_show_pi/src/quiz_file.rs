@@ -1,26 +1,7 @@
-use serde::{Deserialize, Serialize};
+#[cfg(test)]
+pub use quiz_format::Question;
+pub use quiz_format::Quiz;
 use std::path::{Path, PathBuf};
-
-#[derive(Debug, Deserialize, Serialize)]
-pub struct Quiz {
-    #[serde(rename = "Name")]
-    pub name: String,
-    pub questions: Vec<Question>,
-}
-
-#[derive(Debug, Deserialize, Serialize)]
-pub struct Question {
-    #[serde(skip_serializing_if = "Option::is_none")]
-    pub image: Option<String>,
-    #[serde(skip_serializing_if = "Option::is_none")]
-    pub shall_zoom: Option<bool>,
-    #[serde(skip_serializing_if = "Option::is_none")]
-    pub question_sound: Option<String>,
-    #[serde(skip_serializing_if = "Option::is_none")]
-    pub correct_sound: Option<String>,
-    pub text: String,
-    pub answer: String,
-}
 
 pub fn get_quiz(filename: &PathBuf) -> anyhow::Result<Quiz> {
     println!("Reading quiz from {}", filename.display());
